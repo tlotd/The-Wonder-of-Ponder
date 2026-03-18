@@ -1,0 +1,23 @@
+{
+  "the-wonder-of-ponder.ponder.flash_drive.header": "Using the Flash Drive",
+  "the-wonder-of-ponder.ponder.home_entertainment.header": "Home Entertainment",
+  "the-wonder-of-ponder.ponder.change_radio_frequency.header": "Change Radio Frequency",
+  "the-wonder-of-ponder.ponder.change_television_channel.header": "Change Television Channel",
+  "the-wonder-of-ponder.ponder.computer.header": "Using the Computer",
+  "the-wonder-of-ponder.ponder.oxygen_collection.header": "Utilizing the Oxygen Collection",
+  "the-wonder-of-ponder.ponder.keycard_reader.header": "Using the Keycard Reader",
+  "the-wonder-of-ponder.ponder.hev_charger.header": "Using the HEV Charger",
+  "the-wonder-of-ponder.ponder.elevator.header": "Operating the Elevator",
+
+  "the-wonder-of-ponder.ponder.blood_collection.header": "Blood Collection",
+
+  "the-wonder-of-ponder.ponder.traffic_lights.header": "Traffic Lights",
+
+  "tlotd.ponder.tag.technology": "Technology",
+  "tlotd.ponder.tag.technology.description": "Devices, Machines and more...",
+  "tlotd.ponder.tag.magic": "Magic",
+  "tlotd.ponder.tag.magic.description": "To revel in the dark arts requires a strong mind.",
+
+  "roads-n-vehicles.ponder.tag.traffic_signals": "Traffic Signals",
+  "roads-n-vehicles.ponder.tag.traffic_signals.description": "Guiding vehicles safely through complex road networks."
+}

@@ -1,0 +1,66 @@
+{
+	"schemaVersion": 1,
+	"id": "the-wonder-of-ponder",
+	"version": "${version}",
+	"name": "TLOTD: The Wonder of Ponder",
+	"description": "Adds Create's pondering system to TLOTD mods. (Without requiring Create)\n\nHave you ever wondered how the Televison or the Radio works in TLOTD? Or do you want to know how you change the phase of a traffic light in Roads 'n' Vehicles?\n\nWith this mod, you can just hold the ponder key and be amazed.",
+	"authors": [
+		{
+			"name": "TLOTD",
+			"custom": {
+				"modmenu": {
+					"links": {
+						"modmenu.tlotd": "https://tlotd.net/u/tlotd"
+					}
+				}
+			}
+		},
+		{
+			"name": "Isla_Nublar",
+			"custom": {
+				"modmenu": {
+					"links": {
+						"modmenu.tlotd": "https://tlotd.net/u/isla_nublar"
+					}
+				}
+			}
+		}],
+	"contact": {
+		"homepage": "https://tlotd.net/wiki/mc-mod/",
+		"sources": "https://github.com/tlotd/Fabric"
+	},
+	"license": "CC-BY-NC-SA-4.0",
+	"icon": "assets/the-wonder-of-ponder/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"client": [
+			"net.tlotd.the_wonder_of_ponder.TLOTDTheWonderOfPonderClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	},
+	"breaks": {
+		"tlotd": "<0.4.3",
+		"roads-n-vehicles": "<0.0.3"
+	},
+	"custom": {
+		"modmenu": {
+			"parent": {
+				"id": "tlotd",
+				"name": "TLOTD",
+				"description": "Compatible with versions >=0.4.2 of our main mod: TLOTD.",
+				"icon": "assets/the-wonder-of-ponder/tlotd_icon.png"
+			},
+			"links": {
+				"modmenu.tlotd": "https://tlotd.net/u/tlotd",
+				"modmenu.modrinth": "https://modrinth.com/mod/the-wonder-of-ponder",
+				"modmenu.discord": "https://tlotd.net/discord",
+				"modmenu.reddit": "https://www.reddit.com/r/tlotd/"
+			}
+		}
+	}
+}
