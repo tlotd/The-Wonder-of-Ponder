@@ -1,4 +1,6 @@
 {
+  "the-wonder-of-ponder.ponder.dwarven_forging.header": "Using the Dwarven Forge",
+
   "the-wonder-of-ponder.ponder.flash_drive.header": "Using the Flash Drive",
   "the-wonder-of-ponder.ponder.home_entertainment.header": "Home Entertainment",
   "the-wonder-of-ponder.ponder.change_radio_frequency.header": "Change Radio Frequency",
@@ -10,9 +12,12 @@
   "the-wonder-of-ponder.ponder.elevator.header": "Operating the Elevator",
 
   "the-wonder-of-ponder.ponder.blood_collection.header": "Blood Collection",
+  "the-wonder-of-ponder.ponder.witching.header": "Witching",
 
   "the-wonder-of-ponder.ponder.traffic_lights.header": "Traffic Lights",
 
+  "tlotd.ponder.tag.progress": "Progress",
+  "tlotd.ponder.tag.progress.description": "To achieve the hardest goals and the best gear.",
   "tlotd.ponder.tag.technology": "Technology",
   "tlotd.ponder.tag.technology.description": "Devices, Machines and more...",
   "tlotd.ponder.tag.magic": "Magic",

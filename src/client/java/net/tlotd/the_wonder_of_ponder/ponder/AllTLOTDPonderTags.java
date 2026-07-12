@@ -10,19 +10,33 @@ public class AllTLOTDPonderTags {
     public static ResourceLocation tlotd(String id) {
         return new ResourceLocation("tlotd", id);
     }
-
     public static ResourceLocation rnv(String id) {
         return new ResourceLocation("roads-n-vehicles", id);
     }
+    public static ResourceLocation zl(String id) {
+        return new ResourceLocation("zorro-luciernaga", id);
+    }
 
+    public static final ResourceLocation PROGRESS = tlotd("progress");
     public static final ResourceLocation TECHNOLOGY = tlotd("technology");
     public static final ResourceLocation MAGIC = tlotd("magic");
 
     public static final ResourceLocation TRAFFIC_SIGNALS = rnv("traffic_signals");
 
+    public static final ResourceLocation FOX_EARS = zl("traffic_signals");
+
     public static void register(PonderTagRegistrationHelper<ResourceLocation> helper) {
 
         if (CompatModsCheck.TLOTD) {
+            helper.registerTag(PROGRESS)
+                    .addToIndex()
+                    .item(BuiltInRegistries.ITEM.get(tlotd("dwarven_forge")), true, false)
+                    .title("Progress")
+                    .description("To achieve the hardest goals and the best gear.")
+                    .register();
+            helper.addToTag(PROGRESS)
+                    .add(tlotd("dwarven_forge"))
+            ;
             helper.registerTag(TECHNOLOGY)
                     .addToIndex()
                     .item(BuiltInRegistries.ITEM.get(tlotd("circuit_board")), true, false)

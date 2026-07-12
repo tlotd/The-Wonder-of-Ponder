@@ -8,6 +8,7 @@ public class CompatModsCheck {
 
     public static final boolean TLOTD = FabricLoader.getInstance().isModLoaded("tlotd");
     public static final boolean ROADSNVEHICLES = FabricLoader.getInstance().isModLoaded("roads-n-vehicles");
+    public static final boolean ZORRO_LUCIERNAGA = FabricLoader.getInstance().isModLoaded("zorro-luciernaga");
 
     public static final boolean TOUGHASNAILS = FabricLoader.getInstance().isModLoaded("toughasnails");
 

@@ -12,9 +12,11 @@ public class AllTLOTDPonderScenes {
     private static Item tlotd(String id) {
         return BuiltInRegistries.ITEM.get(new ResourceLocation("tlotd", id));
     }
-
     private static Item rnv(String id) {
         return BuiltInRegistries.ITEM.get(new ResourceLocation("roads-n-vehicles", id));
+    }
+    public static Item zl(String id) {
+        return BuiltInRegistries.ITEM.get(new ResourceLocation("zorro-luciernaga", id));
     }
 
     public static void register(PonderSceneRegistrationHelper<ResourceLocation> helper) {
@@ -22,6 +24,14 @@ public class AllTLOTDPonderScenes {
         var HELPER = helper.withKeyFunction(BuiltInRegistries.ITEM::getKey);
 
         if (CompatModsCheck.TLOTD) {
+
+            HELPER.forComponents(
+                    tlotd("dwarven_forge")
+            ).addStoryBoard(
+                    "tlotd/progress/dwarven_forging",
+                    TLOTDScenes::dwarvenForging
+            );
+
             HELPER.forComponents(
                     tlotd("flash_drive")
             ).addStoryBoard(
@@ -83,7 +93,7 @@ public class AllTLOTDPonderScenes {
 
             HELPER.forComponents(
                     tlotd("oxygen_collector"),
-                    tlotd("oxygen_tank"),
+                    tlotd("gas_cylinder"),
                     tlotd("space_suit_chestplate")
             ).addStoryBoard(
                     "tlotd/tech/oxygen_collection",

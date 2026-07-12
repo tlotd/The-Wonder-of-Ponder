@@ -32,7 +32,7 @@ public class TLOTDScenes {
     public static final IntegerProperty SCREEN = IntegerProperty.create("screen", 0, 127);
     public static final IntegerProperty CHANNEL = IntegerProperty.create("channel", 0, 127);
     public static final IntegerProperty FREQUENCY = IntegerProperty.create("frequency", 0, 4);
-    public static final IntegerProperty WOOD_TYPE = IntegerProperty.create("wood_type", 1, 28);
+    public static final IntegerProperty WOOD_TYPE = IntegerProperty.create("wood_type", 0, 28);
     public static final BooleanProperty MODDED = BooleanProperty.create("modded");
     public static final BooleanProperty ON = BooleanProperty.create("on");
 
@@ -46,6 +46,19 @@ public class TLOTDScenes {
     public static final IntegerProperty POWER = IntegerProperty.create("power", 0, 15);
     public static final IntegerProperty STAGE = IntegerProperty.create("stage", 0, 4);
     public static final BooleanProperty LINKED = BooleanProperty.create("linked");
+
+    public static void dwarvenForging(SceneBuilder builder, SceneBuildingUtil util) {
+        PonderSceneBuilder scene = new PonderSceneBuilder(builder.getScene());
+        scene.title("dwarven_forging", "Using the Dwarven Forge");
+        scene.configureBasePlate(0, 0, 5);
+        scene.world().showSection(util.select().layer(0), Direction.UP);
+        scene.idle(5);
+        scene.world().showSection(util.select().layer(1), Direction.DOWN);
+        scene.idle(5);
+        scene.overlay().showControls(util.vector().blockSurface(new BlockPos(2, 1, 2), Direction.NORTH), Pointing.DOWN, 60).rightClick().withItem(Items.COAL.getDefaultInstance());
+        scene.idle(80);
+        scene.markAsFinished();
+    }
 
     public static void flashDrive(SceneBuilder builder, SceneBuildingUtil util) {
         PonderSceneBuilder scene = new PonderSceneBuilder(builder.getScene());
@@ -166,6 +179,10 @@ public class TLOTDScenes {
         scene.idle(5);
         scene.world().modifyBlock(new BlockPos(1, 2, 2), state -> state.setValue(WOOD_TYPE, 10), true);
         scene.idle(20);
+        scene.overlay().showControls(util.vector().blockSurface(new BlockPos(1, 2, 2), Direction.UP), Pointing.DOWN, 20).rightClick().withItem(item("tlotd", "megaregolith_tiles"));
+        scene.idle(5);
+        scene.world().modifyBlock(new BlockPos(1, 2, 2), state -> state.setValue(WOOD_TYPE, 0), true);
+        scene.idle(20);
         if (CompatModsCheck.AETHER || CompatModsCheck.ALEXSCAVES || CompatModsCheck.BIOMESOPLENTY || CompatModsCheck.TWILIGHTFOREST) {
             scene.addKeyframe();
             if (CompatModsCheck.AETHER) {
@@ -269,7 +286,7 @@ public class TLOTDScenes {
         scene.idle(5);
         scene.world().showSection(util.select().layer(2), Direction.DOWN);
         scene.idle(5);
-        scene.overlay().showControls(util.vector().blockSurface(new BlockPos(1, 2, 2), Direction.NORTH), Pointing.UP, 60).rightClick().withItem(item("tlotd", "oxygen_tank"));
+        scene.overlay().showControls(util.vector().blockSurface(new BlockPos(1, 2, 2), Direction.NORTH), Pointing.UP, 60).rightClick().withItem(item("tlotd", "gas_cylinder"));
         scene.idle(20);
         scene.overlay().showControls(util.vector().blockSurface(new BlockPos(3, 2, 2), Direction.NORTH), Pointing.UP, 60).rightClick().withItem(item("tlotd", "space_suit_chestplate"));
         scene.idle(60);
